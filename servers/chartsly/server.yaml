@@ -1,0 +1,23 @@
+name: chartsly
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: productivity
+  tags:
+    - productivity
+    - charts
+    - images
+    - data-visualization
+    - remote
+about:
+  title: Chartsly
+  description: Make and publish charts from data, design image templates and render them with new text, images and colors
+  icon: https://chartsly.com/_tessera/assets/src/brand/icon.svg
+remote:
+  transport_type: streamable-http
+  url: https://chartsly.com/api/mcp
+oauth:
+  - provider: chartsly
+    secret: chartsly.personal_access_token
+    env: CHARTSLY_PERSONAL_ACCESS_TOKEN
